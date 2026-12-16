@@ -1,0 +1,207 @@
+/* Georgi Yogi — shared styles */
+@font-face{font-family:"Kawit";src:url("https://framerusercontent.com/assets/wlEyOa80yQx7K8nsdDJ2wa71E.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Garamond";src:url("fonts/AppleGaramond.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"Satoshi";src:url("fonts/Satoshi-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Satoshi";src:url("fonts/Satoshi-Medium.ttf") format("truetype");font-weight:500;font-display:swap}
+@font-face{font-family:"Satoshi";src:url("fonts/Satoshi-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+
+:root{
+  --forest:#0E5655; --forest-light:#3A7A78;
+  --cream:#FFFDF7; --stone:#F5F2ED; --ink:#33363A;
+  --grass:#BAB115; --grass-light:#CCC770; --grass-pale:#E0DC8D; --grass-mist:#F0EEC8;
+  --clay:#AD805A; --soil:#5C331E;
+  --plum:#784963; --rose:#B3608E;
+  --radius:20px;
+  --max:1200px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Satoshi",system-ui,sans-serif;color:var(--forest);background:var(--forest);line-height:1.35;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 32px}
+
+/* Logo (mask so it takes any colour) */
+.logo{display:block;aspect-ratio:3270/772;background:currentColor;-webkit-mask:url("img/logo-mask.svg") center/contain no-repeat;mask:url("img/logo-mask.svg") center/contain no-repeat}
+
+/* Navigation */
+.nav{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;flex-direction:column;align-items:center;gap:10px;padding:14px 16px;color:var(--cream)}
+.nav .logo{width:110px}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;gap:40px}
+.nav a{text-decoration:none;font-weight:500;font-size:16px}
+.nav a:hover{opacity:.75}
+.nav a[aria-current="page"]{text-decoration:underline;text-underline-offset:5px}
+
+/* Type */
+.display{font-family:"Kawit",serif;font-weight:400;text-transform:uppercase;line-height:.95;margin:0;color:var(--cream)}
+.serif{font-family:"Garamond",serif;font-weight:700;letter-spacing:.05em;line-height:1.05}
+h2.serif{font-size:43px;margin:0 0 28px}
+.label{font-weight:500;text-transform:uppercase;letter-spacing:.03em;font-size:17px;margin:0 0 18px}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:10px 24px;border:0;border-radius:10px;background:var(--plum);color:#fff;font:700 15px "Satoshi",sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 1px 2px rgba(0,0,0,.25);transition:background .2s}
+.btn:hover{background:#5f3a4f}
+.btn.wide{width:100%;max-width:375px}
+
+/* Hero with video */
+.hero{position:relative;overflow:hidden;color:var(--cream);background:var(--forest);border-radius:0 0 var(--radius) var(--radius)}
+.hero video,.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .shade{position:absolute;inset:0;background:rgba(0,0,0,.18)}
+.hero-inner{position:relative;z-index:2}
+
+/* ---------- Home ---------- */
+.home-hero{min-height:690px}
+.home-hero .hero-inner{padding:120px 48px 80px}
+.home-hero .l1{font-size:clamp(48px,7vw,100px)}
+.home-hero .l2{font-size:clamp(78px,11.5vw,166px)}
+
+.band{padding:56px 0}
+.band-grass{background:var(--grass-light)}
+.band-clay{background:var(--clay)}
+.band-yellow{background:var(--grass)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+
+/* Testimonials */
+.tcard{margin:0;position:relative;background:var(--grass-pale);border-radius:var(--radius);box-shadow:0 1px 2px rgba(0,0,0,.25);padding:24px 24px 20px;min-height:200px;display:flex;flex-direction:column;justify-content:space-between;gap:18px;max-width:532px}
+.tquote{margin:0;font-size:19px;line-height:1.2}
+.tfoot{display:flex;justify-content:space-between;align-items:center}
+.tname{font-size:22px}
+.tnav{display:flex;gap:10px}
+.tnav button{width:34px;height:34px;border-radius:50%;border:0;background:var(--forest);color:var(--cream);font:500 18px "Satoshi",sans-serif;cursor:pointer;display:grid;place-items:center}
+.tnav button:hover{background:var(--forest-light)}
+.about-teaser p{font-size:19px;margin:0 0 56px;max-width:480px}
+
+/* Feature tiles */
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;text-align:center}
+.tile img{width:238px;height:246px;object-fit:cover;border-radius:var(--radius);margin:0 auto 20px;box-shadow:0 1px 2px rgba(0,0,0,.25)}
+.tile h3{font-family:"Garamond",serif;font-weight:700;color:var(--cream);font-size:24px;line-height:1.1;margin:0 auto;max-width:200px}
+
+.offer h2{font-family:"Garamond",serif;font-weight:700;font-size:clamp(48px,6vw,72px);margin:0}
+.offer p{font-size:21px;margin:0 0 28px;max-width:480px}
+.offer .btn{margin-top:28px}
+
+/* Footer */
+.footer{background:var(--forest);color:var(--cream);padding:64px 0 96px}
+.footer .wrap{display:flex;justify-content:space-between;align-items:flex-start;gap:40px;max-width:1000px}
+.footer .logo{width:165px}
+.footer-cols{display:flex;gap:40px;font-size:15px}
+.footer-cols h4{margin:0 0 8px;font-size:15px;font-weight:700}
+.footer-cols ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.footer-cols a{text-decoration:none}
+.footer-cols a:hover{text-decoration:underline}
+
+/* ---------- Classes ---------- */
+.classes-hero{min-height:760px}
+.classes-hero .hero-inner{padding:150px 48px 70px;min-height:760px;display:flex;flex-direction:column;justify-content:space-between}
+.classes-hero .display{font-size:clamp(52px,7vw,100px)}
+.classes-hero .quote{font-family:"Garamond",serif;font-style:italic;font-size:clamp(28px,3vw,40px);margin:0}
+.page-grass{background:var(--grass)}
+.intro{padding:56px 0 48px;color:var(--ink);font-size:17px}
+.intro p{margin:0 0 18px;text-align:justify}
+.panel{background:var(--grass-pale);border-radius:var(--radius);padding:40px 40px 40px;box-shadow:0 1px 2px rgba(0,0,0,.15)}
+.panel h2{font-family:"Garamond",serif;font-size:clamp(44px,5vw,64px);margin:0;line-height:1}
+.panel .sub{font-weight:700;font-size:20px;margin:6px 0 28px}
+.prices{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.price{background:var(--cream);border-radius:14px;padding:18px 18px 20px;display:flex;flex-direction:column;color:var(--ink)}
+.chips{display:flex;align-items:center;gap:8px;font-size:13px;margin-bottom:10px}
+.chip{background:var(--forest);color:var(--cream);border-radius:20px;padding:2px 9px;font-weight:700;font-size:12px}
+.price h3{font-size:19px;font-weight:700;margin:0 0 8px;text-transform:uppercase;line-height:1.15}
+.price .desc{font-size:15px;margin:0 0 10px;line-height:1.3}
+.amount{display:flex;align-items:baseline;gap:6px;color:var(--forest);margin:4px 0 8px}
+.amount b{font-family:"Garamond",serif;font-weight:400;font-size:52px;line-height:1}
+.amount span{font-size:14px;color:var(--ink);white-space:nowrap}
+.price .note{font-size:14px;font-weight:700;margin:0 0 8px}
+.price .dur{font-size:14px;margin:0 0 14px}
+.packs{background:var(--grass-mist);border-radius:10px;padding:10px 12px;font-size:13px;margin-bottom:16px}
+.packs strong{display:block;color:var(--forest);font-size:14px;margin-bottom:6px}
+.packs div{display:flex;justify-content:space-between;gap:8px;margin-bottom:6px}
+.packs small{font-size:12px}
+.price .btn{margin-top:auto;width:100%;font-size:14px;min-height:36px;padding:8px 10px}
+.corporate{margin-top:20px;background:var(--forest);color:var(--cream);border-radius:14px;padding:20px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.corporate h3{margin:0;font-size:20px;font-weight:700;text-transform:uppercase}
+.corporate p{margin:4px 0 0;font-size:15px}
+.corporate .right{display:flex;align-items:center;gap:24px}
+.corporate .req{font-size:20px}
+.corporate .btn{min-width:240px}
+.benefits{display:grid;grid-template-columns:repeat(5,1fr);gap:24px;text-align:center;padding:56px 0}
+.benefits p{font-family:"Garamond",serif;font-weight:700;font-size:26px;line-height:1.05;margin:0}
+.cta-card{background:var(--cream);border-radius:var(--radius);padding:44px 60px;display:flex;align-items:center;justify-content:space-between;gap:32px;box-shadow:0 1px 2px rgba(0,0,0,.15);margin-bottom:24px}
+.cta-card h2{font-family:"Garamond",serif;font-weight:700;font-size:clamp(30px,3.4vw,44px);margin:0}
+.cta-card .btn{min-width:300px}
+
+/* ---------- About ---------- */
+.about-hero{border-radius:0 0 var(--radius) var(--radius)}
+.about-hero .shade{background:rgba(60,35,15,.22)}
+.about-hero .hero-inner{padding-top:150px;padding-bottom:90px}
+.about-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:64px;align-items:start}
+.about-hero .display{font-size:clamp(44px,5.6vw,82px);margin-bottom:56px}
+.about-hero .display .big{display:block;font-size:1.32em}
+.about-text{display:grid;grid-template-columns:1fr 1fr;gap:32px;font-size:17px;text-align:justify;hyphens:auto}
+.about-text p{margin:0 0 18px}
+.about-photo{width:100%;aspect-ratio:609/837;object-fit:cover;border-radius:var(--radius)}
+.what-yoga{margin-top:64px;font-size:17px;text-align:justify}
+.about-bottom{background:var(--grass-light);border-radius:0 0 var(--radius) var(--radius);padding:70px 0 80px;text-align:center;color:var(--forest)}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:64px}
+.pillars p{font-family:"Garamond",serif;font-weight:700;font-size:34px;line-height:1.05;margin:0}
+.about-bottom .lead{font-size:23px;color:var(--ink);margin:0 auto 32px;max-width:520px}
+
+/* ---------- Contact ---------- */
+.contact{background:var(--forest);color:var(--cream);border-radius:0 0 var(--radius) var(--radius);padding:120px 0 80px}
+.contact .two-col{gap:80px}
+.contact .display{font-size:clamp(56px,6vw,80px);margin-bottom:36px}
+.contact .lead{font-size:20px;margin:0 0 48px;max-width:380px}
+.contact-links{display:grid;gap:8px;font-size:21px}
+.contact-links a{display:flex;align-items:center;gap:10px;text-decoration:none}
+.contact-links a:hover{text-decoration:underline}
+.contact-links svg{width:22px;height:22px;flex:none}
+.form{display:grid;gap:18px}
+.form label{display:grid;gap:8px;font-size:13px;font-weight:500;color:rgba(255,253,247,.65)}
+.form input,.form select,.form textarea{width:100%;font:16px "Satoshi",sans-serif;color:var(--cream);background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.08);border-radius:10px;padding:10px 12px;min-height:44px;outline:none}
+.form textarea{min-height:140px;resize:vertical}
+.form select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23FFFDF7' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center}
+.form select option{color:#111}
+.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--grass-pale)}
+.form .btn{background:var(--rose);width:100%}
+.form .btn:hover{background:#9a4f79}
+.form-msg{font-size:15px;min-height:1em;margin:0}
+.footer.light{background:var(--cream);color:#111}
+.footer.light .footer-cols a{color:#888}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1000px){
+  .prices{grid-template-columns:repeat(2,1fr)}
+  .benefits{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .about-photo{max-width:480px}
+}
+@media (max-width:760px){
+  .wrap{padding:0 20px}
+  .nav ul{gap:28px}
+  .nav .logo{width:96px}
+  .home-hero{min-height:560px}
+  .home-hero .hero-inner{padding:110px 20px 60px}
+  .two-col{grid-template-columns:1fr;gap:48px}
+  .about-teaser{text-align:center}
+  .about-teaser p{margin:0 auto 28px;text-align:justify}
+  h2.serif{text-align:center}
+  .tcard{margin:0 auto}
+  .tiles{grid-template-columns:1fr;gap:48px}
+  .offer h2{text-align:center}
+  .offer .btn{width:100%}
+  .footer .wrap{flex-direction:column;padding:0 28px}
+  .classes-hero,.classes-hero .hero-inner{min-height:560px}
+  .classes-hero .hero-inner{padding:120px 20px 40px}
+  .panel{padding:28px 18px}
+  .prices{grid-template-columns:1fr}
+  .corporate,.corporate .right{flex-direction:column;align-items:flex-start}
+  .corporate .btn{width:100%;min-width:0}
+  .benefits{grid-template-columns:1fr;gap:20px}
+  .cta-card{flex-direction:column;padding:32px 24px;text-align:center}
+  .cta-card .btn{min-width:0;width:100%}
+  .about-hero .hero-inner{padding-top:110px;padding-bottom:60px}
+  .home-hero .l1{font-size:13vw}
+  .home-hero .l2{font-size:21vw}
+  .about-text{grid-template-columns:1fr;gap:0}
+  .pillars{grid-template-columns:1fr;gap:20px}
+  .contact{padding:110px 0 60px}
+}
