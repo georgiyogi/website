@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Georgi Yogi · Yoga to embody presence</title>
+<meta name="description" content="Online yoga classes with Georgi: Hatha, Vinyasa and somatic practice in small groups, for all levels.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<nav class="nav" aria-label="Main">
+  <a href="index.html" aria-label="Georgi Yogi, home"><span class="logo"></span></a>
+  <ul><li><a href="classes.html">Classes</a></li><li><a href="about-me.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
+</nav>
+<header class="hero home-hero">
+  <video autoplay muted loop playsinline poster="" aria-hidden="true"><source src="https://framerusercontent.com/assets/10lgJ9SEqRyCI6umRhwQSeSgE.mp4" type="video/mp4"></video>
+  <div class="shade"></div>
+  <div class="hero-inner">
+    <h1 class="display"><span class="l1" style="display:block">Yoga to embody</span><span class="l2" style="display:block">Presence</span></h1>
+  </div>
+</header>
+
+<main>
+<section class="band band-grass">
+  <div class="wrap two-col">
+    <div>
+      <h2 class="serif">Testimonials</h2>
+      <figure class="tcard" id="tcard" aria-live="polite">
+        <blockquote class="tquote" id="tquote">You’re very attentive to your students. You always check if anyone is hurt and adjust exercises to their needs. The classes feel calm and relaxing, which makes for a safe and supportive environment.</blockquote>
+        <figcaption class="tfoot"><span class="tname" id="tname">Katia</span>
+          <span class="tnav"><button type="button" id="tprev" aria-label="Previous testimonial">&lt;</button><button type="button" id="tnext" aria-label="Next testimonial">&gt;</button></span>
+        </figcaption>
+      </figure>
+    </div>
+    <div class="about-teaser">
+      <h2 class="serif">About me</h2>
+      <p>“Yoga came into my life almost without warning when I was 18 years old. At the time, I couldn’t have imagined the depth and richness it would eventually bring.”</p>
+      <a class="btn wide" href="about-me.html">Read more</a>
+    </div>
+  </div>
+</section>
+
+<section class="band band-clay">
+  <div class="wrap tiles">
+    <div class="tile"><img src="https://framerusercontent.com/images/OW6nfHK80VLQYmcREkrnFO0uFNM.png?scale-down-to=512" alt="Students in downward dog during a group class" loading="lazy"><h3>Yoga practice rooted in presence and kindness</h3></div>
+    <div class="tile"><img src="https://framerusercontent.com/images/qjwBHZq32ePqUpQfnvrnn3f55yA.png?scale-down-to=512" alt="Georgi adjusting a student’s posture" loading="lazy"><h3>A rich multi-disciplinary approach</h3></div>
+    <div class="tile"><img src="https://framerusercontent.com/images/qDat6WAvyzSb3sz21xLIyczbkRI.png?scale-down-to=512" alt="Group seated with arms raised by the window" loading="lazy"><h3>English-speaking guidance for all levels</h3></div>
+  </div>
+</section>
+
+<section class="band band-grass offer">
+  <div class="wrap two-col" style="align-items:center">
+    <h2>What I offer</h2>
+    <div>
+      <p>My approach integrates Hatha and Vinyasa with somatic practices, breath and attentive movement.</p>
+      <p>Sessions are designed to cultivate presence, curiosity and a deeper connection with the body.</p>
+      <a class="btn wide" href="classes.html">Learn more</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <a href="index.html" aria-label="Georgi Yogi, home"><span class="logo"></span></a>
+    <div class="footer-cols">
+      <div><h4>Explore</h4><ul><li><a href="about-me.html">About me</a></li><li><a href="classes.html">Classes</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h4>Connect</h4><ul><li><a href="mailto:hola@georgiyogi.com?subject=Yoga%20session%20inquiry">hola@georgiyogi.com</a></li><li><a href="https://www.instagram.com/georgi.yogi/" target="_blank" rel="noopener">Instagram</a></li></ul></div>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var T = [{"n": "Katia", "q": "You’re very attentive to your students. You always check if anyone is hurt and adjust exercises to their needs. The classes feel calm and relaxing, which makes for a safe and supportive environment."}, {"n": "Ani", "q": "I searched for a good yoga teacher for a long time, trying different studios and online classes, until I found Georgi. She’s truly the best teacher I’ve ever had. She’s deeply dedicated, incredibly knowledgeable, and has a real gift for sharing what she knows. I’ve learned so much with her!"}, {"n": "Cami", "q": "Your calm voice, and your profound attention to all of us, making corrections and adapting the postures when necessary."}, {"n": "Phoebe", "q": "Your vibe is very present. You take time for everyone and come across like a very grounded and inspired person."}, {"n": "Pietro", "q": "What I like most about the classes is the judgement free and relaxing environment."}, {"n": "Elle", "q": "I always feel renewed at the end of her classes. I also love how she combines music and scents to bring out the best in the exercises."}, {"n": "Agnes", "q": "Welcome energy in the classes, simple guidances and safe space for experience."}, {"n": "Marco", "q": "Classes with Georgi always feel very mindful and with such a positive impact on mind and body. It’s definitely not just a physical activity, it’s something more, really hard to replicate."}], i = 0;
+  var q = document.getElementById('tquote'), n = document.getElementById('tname');
+  function show(k){ i = (k + T.length) % T.length; q.textContent = T[i].q; n.textContent = T[i].n; }
+  document.getElementById('tprev').addEventListener('click', function(){ show(i - 1); });
+  document.getElementById('tnext').addEventListener('click', function(){ show(i + 1); });
+})();
+</script>
+</body>
+</html>
